@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Client Lead Management System</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+    <h1>Client Lead Management System</h1>
+</header>
+
+<div class="container">
+
+    <div class="form-box">
+        <h2>Add New Lead</h2>
+
+        <input type="text" id="clientName" placeholder="Client Name">
+
+        <input type="email" id="clientEmail" placeholder="Email">
+
+        <input type="text" id="clientPhone" placeholder="Phone Number">
+
+        <input type="text" id="clientCompany" placeholder="Company">
+
+        <button onclick="addLead()">Add Lead</button>
+    </div>
+
+    <div class="table-box">
+
+        <h2>All Leads</h2>
+
+        <input type="text" id="search" placeholder="Search Client..."
+        onkeyup="searchLead()">
+
+        <table>
+
+            <thead>
+
+                <tr>
+                    <th>Name</th>
+                    <th>Email</th>
+                    <th>Phone</th>
+                    <th>Company</th>
+                    <th>Action</th>
+                </tr>
+
+            </thead>
+
+            <tbody id="leadTable">
+
+            </tbody>
+
+        </table>
+
+    </div>
+
+</div>
+
+    <script src="script.js"></script>
+</body>
+</html>
